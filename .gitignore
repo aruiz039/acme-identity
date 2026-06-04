@@ -5,6 +5,7 @@
 *.tfplan
 *.tfvars
 !*.example.tfvars
+!*.auto.tfvars
 
 # Secrets
 *.pem
